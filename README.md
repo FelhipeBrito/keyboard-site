@@ -1,16 +1,51 @@
-# React + Vite
+# Keyboard Site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Catálogo/vitrine de teclados com monetização através
+de links de afiliados do Mercado Livre.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- Vite
+- JavaScript
+- CSS
+- Vercel
+- GitHub
 
-## React Compiler
+## Estado atual
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Projeto publicado
+- 48 teclados cadastrados
+- Busca funcionando
+- Filtros funcionando
+- Dark mode
+- Header fixo
+- Páginas individuais dos produtos
+- Links de afiliado configurados
+- Imagens dos produtos configuradas
+- Deploy na Vercel
 
-## Expanding the ESLint configuration
+## Links
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Site:
+https://keyboards-xi.vercel.app/
+
+GitHub:
+https://github.com/FelhipeBrito/keyboard-site
+
+## Próximos passos
+
+- Observar tráfego
+- Adicionar analytics
+- Acompanhar cliques nos links de afiliado
+- Avaliar se o projeto gera conversões
+- Trabalhar aquisição de tráfego
+
+## Decisões
+
+- Sem backend neste momento
+- Sem login
+- Sem banco de dados
+- Catálogo mantido manualmente
+- Sem preços exibidos, pois os preços do Mercado Livre podem mudar
+- Projeto propositalmente simples para validar a ideia
